@@ -1,4 +1,4 @@
-# Tournament Simulator
+![tournament-simulator](.github/social-preview.png)
 
 Full-stack sports tournament simulator with a Python/PostgreSQL simulation engine and a React + Vite web interface.
 
